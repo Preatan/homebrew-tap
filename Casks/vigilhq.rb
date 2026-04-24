@@ -1,6 +1,6 @@
 cask "vigilhq" do
-  version "0.1.0"
-  sha256 "1e627b6c1aa4840071c48b337d1c9eaeac86f3213e19fa62f55e6b933a73e026"
+  version "0.1.1"
+  sha256 "f39cf035c866b19267c829b7f6858c7f49a5bc3a8ed8732d522414cc6bd4d59c"
 
   url "https://dl.vigilhq.app/VigilHQ-v#{version}.zip"
   name "VigilHQ"
